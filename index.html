@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIVERO · Una publicación sobre una experiencia especulativa</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Vivero es una institución ficticia que cultiva niños como fuente de novedad para la IA. El 26 de noviembre de 2026, quince personas la recorrieron en el Centro DES y conversaron. Esta publicación documenta lo que ocurrió.">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta property="og:title" content="VIVERO">
+  <meta property="og:description" content="Una publicación sobre Vivero, una experiencia de diseño especulativo: sus tres fases (escritorio, cámaras e ingesta), la documentación de la jornada, sus resultados y la investigación de la que nace.">
+  <meta property="og:image" content="media/img/e2-01.webp">
+  <script>/* con doble clic (file://) Chrome bloquea fuentes sueltas: se usan las embebidas */
+    if (location.protocol === "file:") document.write('<link rel="stylesheet" href="css/fonts-local.css">');
+    else document.write('<link rel="preload" href="fonts/Archivo-normal-100_900-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/IBMPlexSerif-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/fonts.css">');</script>
+  <noscript><link rel="stylesheet" href="css/fonts.css"></noscript>
+  <link rel="stylesheet" href="css/vivero.css">
+</head>
+<body>
+  <a class="saltar" href="#vivero-que">Saltar al contenido</a>
+
+  <header class="barra" role="banner">
+    <a class="barra__logo" href="#inicio" aria-label="VIVERO, volver al inicio">VIVERO<span>./</span></a>
+    <nav class="barra__caps" aria-label="Vivero y sus fases; otras dimensiones"><ol id="caps"></ol></nav>
+    <p class="barra__donde" aria-live="polite"><span id="plano" data-plano="presente"><i></i><span>Presente</span></span><span id="donde">Vivero</span></p>
+    <button id="btn-indice" class="barra__btn" type="button" aria-expanded="false" aria-controls="indice">Índice</button>
+    <div id="progreso" class="barra__prog" aria-hidden="true"><span></span></div>
+  </header>
+
+  <nav id="indice" class="indice" aria-label="Índice de la publicación" hidden>
+    <div class="indice__in">
+      <ol id="indice-lista" class="indice__lista"></ol>
+    </div>
+  </nav>
+
+  <main id="pub">
+    <noscript><p style="padding:4rem 1.5rem;font:18px/1.5 serif">Esta publicación necesita JavaScript para armar sus capítulos. El contenido completo está en <code>js/contenido.js</code>.</p></noscript>
+  </main>
+
+  <dialog id="visor" class="visor" aria-labelledby="visor-t">
+    <div class="visor__in">
+      <video controls playsinline preload="none"></video>
+      <div class="visor__info">
+        <p id="visor-t" class="visor__t"></p>
+        <p id="visor-d" class="visor__d"></p>
+        <button id="visor-cerrar" class="barra__btn" type="button">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="lupa" class="lupa" aria-label="Pieza del archivo, en grande">
+    <div class="lupa__in">
+      <img alt="">
+      <div class="lupa__info">
+        <p id="lupa-pie" class="pie"></p>
+        <p id="lupa-n" class="lupa__n"></p>
+        <div class="lupa__ctl"><button id="lupa-ant" class="carr__b" type="button" aria-label="Pieza anterior">←</button><button id="lupa-sig" class="carr__b" type="button" aria-label="Pieza siguiente">→</button><button id="lupa-cerrar" class="barra__btn" type="button">Cerrar</button></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/contenido.js"></script>
+  <script src="js/memoria.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
